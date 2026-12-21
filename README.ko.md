@@ -169,6 +169,7 @@ Agent Skills는 AI 어시스턴트에게 특정 작업을 수행하는 방법을
 - [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - DESIGN.md 프로토콜용 표준 및 도구.
 - [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) - OpenClaw용 오픈 소스 에이전트 스킬.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - Model Context Protocol (MCP) 서버 컬렉션.
+- [awesome-web-scraping-skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) - 웹 스크래핑, 크롤링 및 브라우저 자동화를 위한 엄선된 Agent Skills 목록.
 
 ---
 

@@ -549,6 +549,7 @@ Install from [microsoft/agent-skills](https://github.com/microsoft/agent-skills)
 - [hanfang/claude-memory-skill](https://github.com/hanfang/claude-memory-skill) - Hierarchical memory system with filesystem persistence
 - [wrsmith108/linear-claude-skill](https://github.com/wrsmith108/linear-claude-skill) - Manage Linear issues, projects, and teams
 - [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - 5 evidence-based clinical, lab-result interpretation, and WHO Asia-Pacific nutrition skills (`SKILL.md`), 16 free browser calculators, and a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`)
+- [alapha888/agent-skills-en](https://github.com/alapha888/agent-skills-en) - Five free MIT productivity skills (proofreading, commit messages, meeting notes, code review, deep research); plain SKILL.md files, no scripts, accounts, or API keys
 </details>
 
 <details>

@@ -173,6 +173,7 @@ El fine-tuning cambia permanentemente la forma en que piensa una IA (es caro y d
 - [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - Estándares y herramientas para el protocolo DESIGN.md.
 - [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) - Habilidades de agente de código abierto para OpenClaw.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - Una colección de servidores de Model Context Protocol (MCP).
+- [awesome-web-scraping-skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) - Lista seleccionada de Agent Skills para web scraping, crawling y automatización del navegador.
 
 ---
 

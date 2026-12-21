@@ -182,6 +182,7 @@ Agent Skills 是教導 AI 助理如何執行特定任務的指令檔案。它們
 - [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - DESIGN.md 協議的標準與工具。
 - [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) - OpenClaw 的開源 Agent 技能。
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - 模型上下文協議 (MCP) 伺服器集合。
+- [awesome-web-scraping-skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) - 精選的網頁擷取、爬取和瀏覽器自動化 Agent Skills 清單。
 
 ---
 

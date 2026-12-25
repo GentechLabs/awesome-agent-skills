@@ -535,6 +535,7 @@ Install from [microsoft/agent-skills](https://github.com/microsoft/agent-skills)
 <summary><strong>Marketing</strong></summary>
 
 - [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - Free, open-source GTM skills for B2B prospecting, contact and company enrichment, email verification and CRM cleanup with the Leadsets MCP server
+- [aliarifsoydas/gsc-pap-claude-plugin](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) - Six SEO skills that read your own Search Console, GA4 and Bing data through a hosted MCP server
 - [BrianRWagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills) - 17 marketing frameworks for outreach and audits
 - [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) - Universal SEO skill for website analysis
 - [smixs/creative-director-skill](https://github.com/smixs/creative-director-skill) - 20+ creative methodologies (SIT, TRIZ, SCAMPER)
